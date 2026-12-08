@@ -1,0 +1,15 @@
+{% set media = project.media | projectMedia %}
+{% if media.screenshots.length or media.localPreview %}
+<section class="shell project-media section-space" aria-label="{{ 'Project media' if locale == 'en' else '项目影像' }}">
+  {% for shot in media.screenshots %}
+  <figure><img src="{{ shot.src }}" alt="{{ shot.alt[locale] }}" width="{{ shot.width }}" height="{{ shot.height }}" loading="lazy"><figcaption>{{ shot.alt[locale] }}</figcaption></figure>
+  {% endfor %}
+  {% if media.localPreview %}
+  <figure><video controls preload="none" playsinline{% if media.localPreview.poster %} poster="{{ media.localPreview.poster }}"{% endif %} aria-label="{{ media.localPreview.title[locale] }}">
+    <source src="{{ media.localPreview.src }}" type="{{ media.localPreview.type }}">
+    {% if media.localPreview.captions %}<track kind="captions" src="{{ media.localPreview.captions[locale] }}" srclang="{{ locale }}" label="{{ 'English' if locale == 'en' else '中文' }}" default>{% endif %}
+    <a href="{{ media.localPreview.src }}">{{ media.localPreview.title[locale] }}</a>
+  </video><figcaption>{{ media.localPreview.description[locale] }}</figcaption></figure>
+  {% endif %}
+</section>
+{% endif %}

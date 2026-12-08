@@ -1,0 +1,21 @@
+{
+  "school": { "en": "University of Michigan", "zh": "密歇根大学" },
+  "degree": {
+    "en": "B.S. Computer Science & Mathematics",
+    "zh": "计算机科学与数学双专业，理学学士"
+  },
+  "minor": { "en": "Minor in Digital Studies", "zh": "数字研究辅修" },
+  "year": "2026",
+  "coursework": {
+    "en": "Game Engine Architecture (EECS 498), Computer Game Design, 3D Technical Art & Animation (EECS 298), Computer Vision, User Interface Development, Data Structures & Algorithms, Introduction to Algorithms, Computer Organization.",
+    "zh": "游戏引擎架构（EECS 498）、计算机游戏设计、3D 技术美术与动画（EECS 298）、计算机视觉、用户界面开发、数据结构与算法、算法导论、计算机组成。"
+  },
+  "mathematics": {
+    "en": "Linear Algebra, Numerical Methods, Probability, Combinatorics, Multivariable Calculus.",
+    "zh": "线性代数、数值方法、概率论、组合数学、多元微积分。"
+  },
+  "interdisciplinary": {
+    "en": "Video Games & Learning explored game-based learning, player motivation, learning theory, and how mechanics affect engagement and skill development.",
+    "zh": "Video Games & Learning（电子游戏与学习）课程探讨游戏化学习、玩家动机、学习理论，以及游戏机制如何影响参与度与技能发展。"
+  }
+}

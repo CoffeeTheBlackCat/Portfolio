@@ -1,0 +1,24 @@
+{% set modelList = models | galleryItems("modeling-practice") %}
+{% if modelList.length %}
+<section class="model-collection" aria-label="{{ 'Model collection' if locale == 'en' else '模型作品集' }}">
+  <div class="model-grid">
+    {% for model in modelList %}
+    <article class="model-card">
+      <figure>
+        {% if model.media.largeImage | localAsset %}<a href="{{ model.media.largeImage }}">{% endif %}
+        <img src="{{ model.media.thumbnail or model.media.render }}" alt="{{ model.alt[locale] }}" loading="lazy">
+        {% if model.media.largeImage | localAsset %}</a>{% endif %}
+        <figcaption><h3>{{ model.title[locale] }}</h3><p>{{ model.attribution[locale] }}</p></figcaption>
+      </figure>
+      {% if model.media.wireframe | localAsset %}<figure><img src="{{ model.media.wireframe }}" alt="{{ model.title[locale] }} — {{ 'wireframe' if locale == 'en' else '线框' }}" loading="lazy"><figcaption>{{ "Wireframe" if locale == "en" else "线框" }}</figcaption></figure>{% endif %}
+      {% if model.media.turntable | localAsset %}<video controls muted playsinline preload="none" aria-label="{{ model.title[locale] }} — {{ 'turntable' if locale == 'en' else '旋转展示' }}" poster="{{ model.media.thumbnail or model.media.render }}"><source src="{{ model.media.turntable }}" type="video/mp4"><a href="{{ model.media.turntable }}">{{ "Download turntable" if locale == "en" else "下载旋转展示视频" }}</a></video>{% endif %}
+      <ul class="reference-list">
+        {% if model.media.render | localAsset %}<li><a href="{{ model.media.render }}">{{ "Full render" if locale == "en" else "完整渲染图" }}</a></li>{% endif %}
+        {% if model.media.glb | localAsset %}<li><a href="{{ model.media.glb }}" download>{{ "Download GLB" if locale == "en" else "下载 GLB 模型" }}</a></li>{% endif %}
+        {% if model.sourceUrl %}<li><a href="{{ model.sourceUrl }}" rel="external noreferrer">{{ "Source on Sketchfab" if locale == "en" else "Sketchfab 来源" }} ↗</a></li>{% endif %}
+      </ul>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

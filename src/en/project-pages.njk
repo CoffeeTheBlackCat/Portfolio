@@ -1,0 +1,14 @@
+---
+pagination:
+  data: projects
+  size: 1
+  alias: project
+permalink: "/en/projects/{{ project.slug }}/index.html"
+layout: layouts/project.njk
+locale: en
+eleventyComputed:
+  title: "{{ project.title.en }}"
+  description: "{{ project.summary.en }}"
+  alternateEn: "/en/projects/{{ project.slug }}/"
+  alternateZh: "/zh/projects/{{ project.slug }}/"
+---

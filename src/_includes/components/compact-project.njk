@@ -1,0 +1,9 @@
+<article class="compact-project" data-project="{{ project.slug }}">
+  {% if project.image %}<img src="{{ project.image.src }}" alt="{{ project.image.alt[locale] }}" width="{{ project.image.width }}" height="{{ project.image.height }}" loading="lazy">{% endif %}
+  <div>
+    {% if project.badge %}<p class="project-badge">{{ project.badge[locale] }}</p>{% endif %}
+    <h3><a href="/{{ locale }}/projects/{{ project.slug }}/">{{ project.title[locale] }}</a></h3>
+    <p>{{ project.summary[locale] }}</p>
+    {% set externalLinks = project.externalLinks %}{% include "components/external-links.njk" %}
+  </div>
+</article>

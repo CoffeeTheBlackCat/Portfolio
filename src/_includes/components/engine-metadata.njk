@@ -1,0 +1,8 @@
+{% if project.platforms.length %}
+<dl class="engine-metadata">
+  <div class="engine-platforms"><dt>{{ "Cross-platform" if locale == "en" else "跨平台" }}</dt><dd>{{ project.platforms | join(" · ") }}</dd></div>
+  <div><dt>{{ "Development / Build Environments" if locale == "en" else "开发 / 构建环境" }}</dt><dd>{{ project.buildEnvironments | join(" · ") }}</dd></div>
+  <div class="engine-stack"><dt>{{ "Core Stack" if locale == "en" else "核心技术栈" }}</dt><dd>{{ project.technologies | join(" · ") }}</dd></div>
+</dl>
+<p class="development-note">{{ project.developmentNote[locale] }}</p>
+{% endif %}

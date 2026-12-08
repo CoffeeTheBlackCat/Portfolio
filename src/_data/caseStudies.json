@@ -1,0 +1,350 @@
+{
+  "cpp-game-engine": [
+    {
+      "id": "overview",
+      "status": "published",
+      "title": {
+        "en": "From engine development to a playable game",
+        "zh": "从引擎开发到可玩游戏"
+      },
+      "paragraphs": [
+        {
+          "en": "I developed this C++20 engine iteratively for Game Engine Architecture (EECS 498). The work brought together game-world behavior, data-driven configuration, rendering, audio, and resource loading across successive course assignments.",
+          "zh": "我在 Game Engine Architecture（EECS 498）课程中以 C++20 迭代开发了这个引擎，通过一系列课程作业逐步整合游戏世界行为、数据驱动配置、渲染、音频与资源加载。"
+        },
+        {
+          "en": "I then used my custom engine as the technical foundation for Night of the Forge, a playable survival game with data-driven weapon forging. The engine and the game are presented separately: one describes the underlying technology, the other its application.",
+          "zh": "随后，我以自研引擎为技术基础，制作了具有数据驱动武器锻造机制的可玩生存游戏 Night of the Forge。引擎与游戏分别展示：前者介绍底层技术，后者展示其应用。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "game-loop",
+      "status": "published",
+      "title": {
+        "en": "Game loop, actors & world behavior",
+        "zh": "游戏循环、角色与世界行为"
+      },
+      "paragraphs": [
+        {
+          "en": "The game-world work covered the game loop, actors/entities, actor positioning, and scenes. Alongside these foundations, I worked on collision and contact behavior for interactions within the game world.",
+          "zh": "游戏世界相关工作涵盖游戏循环、角色／实体、角色位置与场景。在这些基础之上，我还进行了用于世界内交互的碰撞与接触行为开发。"
+        },
+        {
+          "en": "Dialogue and scene transitions extended that work to conversations and movement between scenes. Together, these areas formed the gameplay-facing part of the engine project.",
+          "zh": "对话与场景切换将这部分工作延伸到交谈及场景之间的转换，共同构成引擎项目中面向玩法的功能。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "json-scenes",
+      "status": "published",
+      "title": {
+        "en": "JSON, templates & scene loading",
+        "zh": "JSON、模板与场景加载"
+      },
+      "paragraphs": [
+        {
+          "en": "The engine work included JSON configuration, templates, and data-driven scene loading, with RapidJSON in the supporting stack. These formed the project's data-oriented side, alongside its C++ game-world systems.",
+          "zh": "引擎工作包括 JSON 配置、模板与数据驱动的场景加载，配套技术栈包含 RapidJSON。这些内容构成项目中面向数据的部分，与 C++ 游戏世界系统相配合。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "rendering-camera",
+      "status": "published",
+      "title": {
+        "en": "Rendering, camera & media resources",
+        "zh": "渲染、相机与媒体资源"
+      },
+      "paragraphs": [
+        {
+          "en": "Rendering and camera systems formed the visual side of the engine, with SDL2 in the technology stack. The project also covered audio and resource loading, bringing media support alongside the game-world and scene systems.",
+          "zh": "渲染与相机系统构成引擎的视觉部分，技术栈包含 SDL2。项目同时涵盖音频与资源加载，为游戏世界和场景系统提供媒体相关功能。"
+        },
+        {
+          "en": "The supporting libraries included SDL2_image, SDL2_mixer, and SDL2_ttf, in addition to GLM and RapidJSON.",
+          "zh": "配套库包括 SDL2_image、SDL2_mixer 与 SDL2_ttf，以及 GLM 和 RapidJSON。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "cross-platform",
+      "status": "published",
+      "title": {
+        "en": "Cross-platform development",
+        "zh": "跨平台开发"
+      },
+      "paragraphs": [
+        {
+          "en": "I developed the engine in C++20 on Windows, then tested it on Windows, macOS, and Linux. Development and build environments included Visual Studio on Windows, Xcode on macOS, and Make on Linux.",
+          "zh": "我在 Windows 上使用 C++20 开发引擎，随后在 Windows、macOS 与 Linux 上进行测试。开发与构建环境包括 Windows 上的 Visual Studio、macOS 上的 Xcode，以及 Linux 上的 Make。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "workflow",
+      "status": "published",
+      "title": {
+        "en": "Iteration & testing workflow",
+        "zh": "迭代与测试流程"
+      },
+      "paragraphs": [
+        {
+          "en": "The engine grew through successive course work rather than a single final implementation. Its development context included test-driven development and automated grading, alongside the iterative addition of engine systems.",
+          "zh": "引擎通过连续的课程实践逐步形成，而非一次性完成。开发过程中逐步加入引擎系统，课程环境同时包含测试驱动开发与自动评分。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    }
+  ],
+  "night-of-the-forge": [
+    {
+      "id": "forging",
+      "status": "published",
+      "title": {
+        "en": "Survival and forging",
+        "zh": "生存与锻造"
+      },
+      "paragraphs": [
+        {
+          "en": "This small roguelike survival game combines custom C++/Lua engine technology with data-driven weapon forging. It was released as a Windows download.",
+          "zh": "这款小型 Roguelike 生存游戏结合自定义 C++/Lua 引擎技术与数据驱动的武器锻造，并以 Windows 下载版形式发布。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    }
+  ],
+  "carnival-chaos": [
+    {
+      "id": "game",
+      "status": "published",
+      "title": {
+        "en": "Team project outcome",
+        "zh": "团队项目成果"
+      },
+      "paragraphs": [
+        {
+          "en": "Carnival Chaos is a released HTML5 Unity game with 2D action and horror elements.",
+          "zh": "Carnival Chaos 是已发布的 HTML5 Unity 游戏，结合 2D 动作与恐怖元素。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "collaboration",
+      "status": "published",
+      "title": {
+        "en": "Collaboration / Workflow",
+        "zh": "协作 / 工作流"
+      },
+      "paragraphs": [
+        {
+          "en": "Collaborated on a Unity/C# team game using Jira and Git.",
+          "zh": "参与 Unity/C# 团队游戏开发，使用 Jira 与 Git 开展项目协作。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "personal-contributions",
+      "status": "published",
+      "title": {
+        "en": "Personal contributions",
+        "zh": "个人贡献"
+      },
+      "subtitle": {
+        "en": "Trailer Production",
+        "zh": "预告片制作"
+      },
+      "paragraphs": [
+        {
+          "en": "Created and edited the Carnival Chaos trailer in Adobe Premiere Pro, shaping the transition from the carnival's welcoming presentation into its horror tone through pacing, music, and visual treatment.",
+          "zh": "使用 Adobe Premiere Pro 独立制作并剪辑 Carnival Chaos 预告片，通过节奏、音乐与视觉处理，将前期轻松的嘉年华氛围逐步转向恐怖基调。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "production-credits",
+      "status": "published",
+      "title": {
+        "en": "Production / Credits Note",
+        "zh": "制作与素材说明"
+      },
+      "paragraphs": [
+        {
+          "en": "The public project page identifies AI-assisted graphics. My trailer contribution covers production and editing, not authorship of every visual or audio asset shown.",
+          "zh": "公开项目页面披露使用了 AI 辅助图形。我的预告片贡献指制作与剪辑，并不表示片中所有视觉或音频素材均由我创作。"
+        }
+      ],
+      "presentation": "note",
+      "evidence": "Reviewed portfolio description"
+    }
+  ],
+  "zelda-nes-recreation": [
+    {
+      "id": "overview",
+      "status": "published",
+      "title": {
+        "en": "Overview",
+        "zh": "项目概览"
+      },
+      "paragraphs": [
+        {
+          "en": "This Unity/C# project combines recreated NES Zelda-style gameplay, my original level design, and custom mechanics built for that level. It goes beyond a one-to-one recreation: the large maze room and its rail push-block extension are my additions.",
+          "zh": "这个 Unity/C# 项目结合了 NES《塞尔达传说》风格的玩法复刻、我的原创关卡设计，以及为该关卡开发的自定义机制。它并非一比一复刻：大型迷宫房间与轨道推块扩展是我加入的内容。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "gameplay",
+      "status": "published",
+      "title": {
+        "en": "Core Gameplay Recreation",
+        "zh": "核心玩法复刻"
+      },
+      "paragraphs": [
+        {
+          "en": "My core recreation work covered player movement, sword combat, bow/beam, boomerang and bombs, room logic, camera/room transitions, stairs/teleport behavior, collisions and triggers. These recreate Zelda-style gameplay rather than claim new inventions.",
+          "zh": "基础复刻工作包括角色移动、剑术战斗、弓／剑气、回旋镖与炸弹、房间逻辑、相机／房间切换、楼梯／传送行为，以及碰撞与触发器。这些内容属于塞尔达风格的玩法复刻，而非原创机制。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "original-level",
+      "status": "published",
+      "title": {
+        "en": "Original Level Design",
+        "zh": "原创关卡设计"
+      },
+      "paragraphs": [
+        {
+          "en": "After recreating the core Zelda-style gameplay systems, I designed an original large-scale maze room that required additional gameplay logic beyond the base recreation. It is intentionally much larger than the recreated rooms, with a maze/trap-style layout of my own design—not a room from Nintendo's original game.",
+          "zh": "在完成基础的《塞尔达传说》风格玩法系统后，我设计了一个原创的大型迷宫房间，并针对该关卡加入了额外的玩法逻辑。它刻意比复刻房间大得多，采用我自己设计的迷宫／陷阱式布局，并非任天堂原作中的房间。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "custom-mechanics",
+      "status": "published",
+      "title": {
+        "en": "Custom Rail Push-Block Mechanic",
+        "zh": "自定义轨道推块机制"
+      },
+      "paragraphs": [
+        {
+          "en": "To support the original maze room, I implemented a custom push-block system constrained by rail paths. The system checks whether a valid rail exists before allowing movement, supports four-direction tile-based pushing, and interacts with room state.",
+          "zh": "为支持原创迷宫关卡，我实现了基于轨道路径的自定义推块系统。系统会在移动前检测目标方向是否存在有效轨道，支持四方向按格移动，并能够与房间状态联动。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    }
+  ],
+  "dream-wonder": [
+    {
+      "id": "my-contribution",
+      "status": "published",
+      "title": {
+        "en": "My Contribution",
+        "zh": "我的贡献"
+      },
+      "paragraphs": [
+        {
+          "en": "Most of the 3D models used in Dream Wonder were created by me and integrated into Unity. The playable project was built on a course-provided code framework, allowing the work to focus primarily on 3D asset creation, presentation, and engine integration.",
+          "zh": "Dream Wonder 中大部分 3D 模型由我独立制作并导入 Unity 完成整合。项目的可玩部分基于课程提供的代码框架搭建，因此我的工作重点主要集中在 3D 资产制作、视觉呈现与游戏引擎集成。"
+        },
+        {
+          "en": "The asset workflow connects Blender modeling with importing and integrating self-made models into a playable Unity environment. This project was created as part of 3D Technical Art & Animation at the University of Michigan.",
+          "zh": "资产流程结合 Blender 建模，以及将自制模型导入并整合到可玩的 Unity 环境中。本项目作为密歇根大学 3D 技术美术与动画课程的一部分创作。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    }
+  ],
+  "computer-vision": [
+    {
+      "id": "filtering",
+      "status": "published",
+      "title": {
+        "en": "Filtering and edges",
+        "zh": "滤波与边缘检测"
+      },
+      "paragraphs": [
+        {
+          "en": "Coursework covered convolution, Gaussian filtering, and edge detection.",
+          "zh": "课程实践涵盖卷积、高斯滤波与边缘检测。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "pyramids",
+      "status": "published",
+      "title": {
+        "en": "Pyramids and blending",
+        "zh": "图像金字塔与融合"
+      },
+      "paragraphs": [
+        {
+          "en": "Exercises included image pyramids and Laplacian blending.",
+          "zh": "练习包括图像金字塔与拉普拉斯融合。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "geometry",
+      "status": "published",
+      "title": {
+        "en": "Alignment and panoramas",
+        "zh": "图像对齐与全景拼接"
+      },
+      "paragraphs": [
+        {
+          "en": "Geometric image-processing work covered homography, RANSAC, and panorama stitching.",
+          "zh": "几何图像处理实践涉及单应性变换、RANSAC 与全景拼接。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "classification",
+      "status": "published",
+      "title": {
+        "en": "Classification",
+        "zh": "分类"
+      },
+      "paragraphs": [
+        {
+          "en": "Classification coursework included KNN and CNN training exercises.",
+          "zh": "分类相关课程实践包括 KNN 与 CNN 训练练习。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    },
+    {
+      "id": "generative",
+      "status": "published",
+      "title": {
+        "en": "Generative image coursework",
+        "zh": "生成式图像课程实践"
+      },
+      "paragraphs": [
+        {
+          "en": "Later coursework included GAN-related work, Stable Diffusion exercises, inpainting, and Pix2Pix.",
+          "zh": "后续课程实践包括 GAN 相关工作、Stable Diffusion 练习、图像修复与 Pix2Pix。"
+        }
+      ],
+      "evidence": "Reviewed portfolio description"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<article class="project-card{% if featured and project.category == 'engine' %} card-featured{% endif %}" data-project="{{ project.slug }}">
+  {% if project.image %}<div class="card-media"><img src="{{ project.image.src }}" alt="{{ project.image.alt[locale] }}" width="{{ project.image.width }}" height="{{ project.image.height }}" loading="lazy"></div>{% endif %}
+  <div class="card-body">
+    {% if project.badge %}<p class="project-badge">{{ project.badge[locale] }}</p>{% endif %}
+    <p class="eyebrow">{{ project.descriptor[locale] }}</p>
+    <h3><a href="/{{ locale }}/projects/{{ project.slug }}/">{{ project.title[locale] }}</a></h3>
+    <p>{{ project.summary[locale] }}</p>
+    {% if project.builtWithProject %}
+    {% set cardFoundation = projects | projectBySlug(project.builtWithProject) %}
+    <p class="card-foundation"><a class="text-link" href="/{{ locale }}/projects/{{ cardFoundation.slug }}/">{% if locale == "en" %}Built with my {{ cardFoundation.title.en }}{% else %}基于我的{{ cardFoundation.title.zh }}开发{% endif %}</a></p>
+    {% endif %}
+    {% if project.platforms.length %}{% include "components/engine-metadata.njk" %}
+    {% elif project.technologies.length %}<ul class="tag-list" aria-label="{{ 'Technologies' if locale == 'en' else '技术栈' }}">{% for technology in project.technologies %}<li>{{ technology | localized(locale) }}</li>{% endfor %}</ul>{% endif %}
+    {% if project.category == "engine" %}
+    <div class="application-actions"><a class="button" href="/{{ locale }}/projects/{{ project.slug }}/">{{ "Explore Engine" if locale == "en" else "探索引擎" }}</a>{% include "components/engine-demo.njk" %}</div>
+    {% else %}
+    <a class="text-link" href="/{{ locale }}/projects/{{ project.slug }}/">{{ "Explore project" if locale == "en" else "查看项目" }}<span class="sr-only"> — {{ project.title[locale] }}</span> <span aria-hidden="true">→</span></a>
+    {% endif %}
+  </div>
+  {% if featured %}
+    {% set applications = projects | applicationsOf(project.slug) %}
+    {% for application in applications %}{% include "components/engine-application.njk" %}{% endfor %}
+  {% endif %}
+</article>

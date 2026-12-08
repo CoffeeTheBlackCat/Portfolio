@@ -1,0 +1,18 @@
+{
+  "name": "tianlin-huang-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bilingual game development portfolio for Tianlin Huang",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy",
+    "build:github": "eleventy --config=eleventy.github.config.js",
+    "check:github": "pnpm run build:github && node scripts/check-site.mjs --github-pages",
+    "test": "node test/content.test.js",
+    "check": "pnpm run build && node scripts/check-site.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

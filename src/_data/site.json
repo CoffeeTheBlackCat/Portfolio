@@ -1,0 +1,31 @@
+{
+  "name": { "en": "Tianlin Huang", "zh": "黄天麟" },
+  "position": {
+    "en": "Game Engine / Gameplay Programmer",
+    "zh": "游戏引擎 / 玩法与客户端开发"
+  },
+  "description": {
+    "en": "Game development portfolio of Tianlin Huang, a University of Michigan Computer Science and Mathematics graduate.",
+    "zh": "黄天麟的游戏开发作品集：密歇根大学计算机科学与数学专业毕业生。"
+  },
+  "contact": { "email": "871820720@qq.com" },
+  "externalLinks": [
+    { "type": "profile", "label": { "en": "itch.io profile", "zh": "itch.io 个人主页" }, "url": "https://coffeetheblackcat.itch.io/" },
+    { "type": "profile", "label": { "en": "YouTube", "zh": "YouTube" }, "url": "https://www.youtube.com/@CoffeeTheBlackCat" },
+    { "type": "profile", "label": { "en": "Sketchfab profile", "zh": "Sketchfab 个人主页" }, "url": "https://sketchfab.com/huangtl1" }
+  ],
+  "nav": {
+    "en": [
+      { "label": "Home", "url": "/en/" },
+      { "label": "Projects", "url": "/en/projects/" },
+      { "label": "3D & Technical Art", "url": "/en/technical-art/" },
+      { "label": "About", "url": "/en/about/" }
+    ],
+    "zh": [
+      { "label": "首页", "url": "/zh/" },
+      { "label": "项目", "url": "/zh/projects/" },
+      { "label": "3D与技术美术", "url": "/zh/technical-art/" },
+      { "label": "关于我", "url": "/zh/about/" }
+    ]
+  }
+}

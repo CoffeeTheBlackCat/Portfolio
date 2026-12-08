@@ -1,0 +1,12 @@
+node_modules/
+.pnpm-store/
+dist/
+dist-offline/
+.vs/
+.cache/
+*.log
+*.zip
+*.pdf
+.env
+.env.*
+.DS_Store

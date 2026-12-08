@@ -1,0 +1,7 @@
+<header class="page-hero shell"><p class="eyebrow">{{ "3D & Technical Art" if locale == "en" else "3D 与技术美术" }}</p><h1>{{ "Modeling & exploration." if locale == "en" else "建模与探索。" }}</h1><p>{{ "Daily Blender modeling practice and a separate showcase project, created as part of 3D Technical Art & Animation at the University of Michigan." if locale == "en" else "每日 Blender 建模练习与独立的课程展示项目，作为密歇根大学 3D 技术美术与动画课程的一部分创作。" }}</p></header>
+<section class="shell section-space">
+  <p>{{ "From individual modeling practice to a playable environment:" if locale == "en" else "从单项建模练习，到可玩环境中的资产应用：" }} <a class="text-link" href="/{{ locale }}/projects/twenty-minute-modeling/">{{ "Daily 3D Modeling Practice" if locale == "en" else "每日 3D 建模练习" }}</a> → <a class="text-link" href="/{{ locale }}/projects/dream-wonder/">Dream Wonder</a>{{ " — integrating self-made 3D assets into Unity." if locale == "en" else " —— 将自制 3D 资产整合进 Unity。" }}</p>
+  {% set projectList = projects | where("category", "technical-art") | ranked %}
+  {% include "components/project-grid.njk" %}
+  {% include "components/model-gallery.njk" %}
+</section>

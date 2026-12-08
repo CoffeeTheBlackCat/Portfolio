@@ -1,0 +1,61 @@
+---
+layout: layouts/base.njk
+---
+{% set sections = caseStudies[project.slug] | publishedSections %}
+{% set sidebarReferences = project.externalLinks | sidebarLinks(sections) %}
+<article class="project-page">
+  <header class="project-hero shell section-space">
+    <a class="back-link" href="/{{ locale }}/{{ 'technical-art' if project.category == 'technical-art' else 'projects' }}/">← {{ ("3D & Technical Art" if locale == "en" else "3D 与技术美术") if project.category == "technical-art" else ("All projects" if locale == "en" else "全部项目") }}</a>
+    <p class="eyebrow">{{ project.descriptor[locale] }}</p>
+    <h1>{{ project.title[locale] }}</h1>
+    {% if project.badge %}<p class="project-badge">{{ project.badge[locale] }}</p>{% endif %}
+    <p class="lede">{{ project.summary[locale] }}</p>
+    {% if project.collaboration %}
+    <dl class="collaboration-metadata">
+      <div><dt>{{ "Project Type" if locale == "en" else "项目类型" }}</dt><dd>{{ project.collaboration.projectType[locale] }}</dd></div>
+      <div><dt>{{ "Engine" if locale == "en" else "引擎" }}</dt><dd>{{ project.collaboration.engine }}</dd></div>
+      <div><dt>{{ "Language" if locale == "en" else "编程语言" }}</dt><dd>{{ project.collaboration.language }}</dd></div>
+      <div><dt>{{ "Collaboration / Workflow" if locale == "en" else "协作 / 工作流" }}</dt><dd>{{ project.collaboration.tools | join(" · ") }}</dd></div>
+    </dl>
+    {% endif %}
+    {% if project.builtWithProject %}
+    {% set foundation = projects | projectBySlug(project.builtWithProject) %}
+    <div class="foundation-link"><span>{{ "Technical Foundation" if locale == "en" else "技术基础" }}</span><a href="/{{ locale }}/projects/{{ foundation.slug }}/">{{ foundation.title[locale] }} <span aria-hidden="true">→</span></a></div>
+    {% endif %}
+    {% if project.platforms.length %}{% include "components/engine-metadata.njk" %}{% include "components/engine-demo.njk" %}
+    {% elif project.technologies.length %}<ul class="tag-list" aria-label="{{ 'Technologies' if locale == 'en' else '技术栈' }}">{% for technology in project.technologies %}<li>{{ technology | localized(locale) }}</li>{% endfor %}</ul>{% endif %}
+  </header>
+  {% if project.image and not project.image.caseStudySection %}<figure class="shell project-image"><img src="{{ project.image.src }}" alt="{{ project.image.alt[locale] }}" width="{{ project.image.width }}" height="{{ project.image.height }}"><figcaption>{{ project.image.alt[locale] }}</figcaption></figure>{% endif %}
+  {% include "components/project-media.njk" %}
+  {% if sections.length or project.externalLinks.length %}
+  <div class="shell case-study-grid section-space{% if not sections.length or not project.externalLinks.length and sections.length < 4 %} case-study-single{% endif %}">
+    {% if sections.length >= 4 or project.externalLinks.length %}
+    <aside class="facts-panel">
+      {% if sections.length >= 4 %}<nav aria-label="{{ 'On this page' if locale == 'en' else '本页目录' }}"><h2>{{ "On this page" if locale == "en" else "本页目录" }}</h2><ol class="contents-list">{% for section in sections %}<li><a href="#{{ section.id }}">{{ section.title[locale] }}</a></li>{% endfor %}</ol></nav>{% endif %}
+      {% if sidebarReferences.length %}<h2>{{ "Explore further" if locale == "en" else "更多链接" }}</h2>{% set externalLinks = sidebarReferences %}{% include "components/external-links.njk" %}{% endif %}
+    </aside>{% endif %}
+    {% if sections.length %}<div class="case-content">
+      {% for section in sections %}
+      <section id="{{ section.id }}" class="case-section{% if section.presentation == 'note' %} production-note{% endif %}">
+        <h2>{{ section.title[locale] }}</h2>
+        {% if section.subtitle %}<h3>{{ section.subtitle[locale] }}</h3>{% endif %}
+        {% for paragraph in section.paragraphs %}<p>{{ paragraph[locale] }}</p>{% endfor %}
+        {% set externalLinks = project.externalLinks | where("section", section.id) %}{% include "components/external-links.njk" %}
+        {% if project.image and project.image.caseStudySection == section.id %}
+        <figure class="project-image"><img src="{{ project.image.src }}" alt="{{ project.image.alt[locale] }}" width="{{ project.image.width }}" height="{{ project.image.height }}" loading="lazy"><figcaption>{{ project.image.alt[locale] }}</figcaption></figure>
+        {% endif %}
+      </section>
+      {% endfor %}
+    </div>{% endif %}
+  </div>{% endif %}
+  {% set applications = projects | applicationsOf(project.slug) %}
+  {% if applications.length %}
+  <section class="shell engine-applications section-space" aria-labelledby="engine-applications-title">
+    <h2 id="engine-applications-title">{{ "Built With This Engine" if locale == "en" else "基于此引擎开发的游戏" }}</h2>
+    <p>{{ "I used this engine to build Night of the Forge—a playable application of the technology described above." if locale == "en" else "我使用这个引擎开发了 Night of the Forge，将上述技术用于实际可玩的游戏。" }}</p>
+    {% set applicationHeading = 3 %}
+    {% for application in applications %}{% include "components/engine-application.njk" %}{% endfor %}
+  </section>
+  {% endif %}
+  {% if project.gallery %}<div class="shell">{% include "components/model-gallery.njk" %}</div>{% endif %}
+</article>

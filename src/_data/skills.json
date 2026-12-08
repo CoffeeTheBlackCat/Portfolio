@@ -1,0 +1,120 @@
+[
+  {
+    "group": {
+      "en": "Languages",
+      "zh": "编程语言"
+    },
+    "items": [
+      "C++",
+      "C#",
+      "Python",
+      "Lua",
+      "JavaScript"
+    ]
+  },
+  {
+    "group": {
+      "en": "Game / Engine",
+      "zh": "游戏与引擎"
+    },
+    "items": [
+      "Unity",
+      {
+        "en": "Custom Engine Development",
+        "zh": "自定义引擎开发"
+      },
+      "SDL2",
+      "Godot"
+    ]
+  },
+  {
+    "group": {
+      "en": "Libraries / Technologies",
+      "zh": "库与技术"
+    },
+    "items": [
+      "GLM",
+      "RapidJSON",
+      "SDL2_image",
+      "SDL2_mixer",
+      "SDL2_ttf"
+    ]
+  },
+  {
+    "group": {
+      "en": "3D / Technical Art",
+      "zh": "3D 与技术美术"
+    },
+    "items": [
+      "Blender",
+      {
+        "en": "3D Modeling",
+        "zh": "3D 建模"
+      },
+      {
+        "en": "UV Mapping",
+        "zh": "UV 展开"
+      },
+      {
+        "en": "Texture Work",
+        "zh": "纹理制作"
+      },
+      {
+        "en": "Basic Animation & Rigging",
+        "zh": "基础动画与绑定"
+      },
+      {
+        "en": "Unity Asset Pipeline",
+        "zh": "Unity 资产流程"
+      }
+    ]
+  },
+  {
+    "group": {
+      "en": "Computer Vision / ML",
+      "zh": "计算机视觉与机器学习"
+    },
+    "items": [
+      "OpenCV",
+      "PyTorch"
+    ]
+  },
+  {
+    "group": {
+      "en": "Development Tools",
+      "zh": "开发工具"
+    },
+    "items": [
+      "Git",
+      "GitHub",
+      "GitLab",
+      "Visual Studio",
+      "VS Code",
+      "Xcode",
+      "Make"
+    ]
+  },
+  {
+    "group": { "en": "Team / Project Workflow", "zh": "团队 / 项目工作流" },
+    "items": ["Jira"]
+  },
+  {
+    "group": { "en": "Creative / Media Tools", "zh": "创作 / 媒体工具" },
+    "items": ["Adobe Premiere Pro"]
+  },
+  {
+    "group": { "en": "Platforms / Environments", "zh": "平台与环境" },
+    "items": ["Windows", "Linux", "macOS"]
+  },
+  {
+    "group": {
+      "en": "Web",
+      "zh": "Web 开发"
+    },
+    "items": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ]
+  }
+]

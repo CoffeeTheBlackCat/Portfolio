@@ -1,0 +1,41 @@
+{% set checkedProjects = projects | validateProjects %}
+<section class="hero">
+  <div class="shell hero-grid section-space">
+    <div>
+      <p class="eyebrow">{{ site.position[locale] }}</p>
+      <h1>{{ "Building engines. Making games." if locale == "en" else "构建引擎，开发游戏。" }}</h1>
+      <p class="lede">{{ "I'm Tianlin Huang, a University of Michigan Computer Science and Mathematics graduate. My work spans custom C++ engine development, gameplay systems, and 3D modeling." if locale == "en" else "我是黄天麟，毕业于密歇根大学计算机科学与数学双专业。我的作品涵盖自定义 C++ 引擎开发、玩法系统与 3D 建模。" }}</p>
+      <div class="hero-actions"><a class="button" href="#selected-work">{{ "Explore my work" if locale == "en" else "浏览精选项目" }}</a><a class="button secondary" href="/{{ locale }}/about/">{{ "About me" if locale == "en" else "关于我" }}</a></div>
+    </div>
+    <dl class="profile-facts">
+      <dt>{{ "Education" if locale == "en" else "教育背景" }}</dt><dd>{{ education.school[locale] }}<br>{{ education.degree[locale] }}<br>{{ education.minor[locale] }} · {{ education.year }}</dd>
+      <dt>{{ "Core tools" if locale == "en" else "核心工具" }}</dt><dd>C++ · C# · SDL2 · Unity · Blender</dd>
+    </dl>
+  </div>
+</section>
+<section id="selected-work" class="shell section-space">
+  <div class="section-heading"><h2>{{ "Featured Technical Work" if locale == "en" else "精选技术作品" }}</h2><a class="text-link" href="/{{ locale }}/projects/">{{ "All projects" if locale == "en" else "全部项目" }} →</a></div>
+  {% set projectList = projects | ranked("featuredRank") %}
+  {% set featured = true %}
+  {% include "components/project-grid.njk" %}
+  {% include "components/model-gallery.njk" %}
+</section>
+<section id="selected-gameplay" class="shell section-space" aria-labelledby="selected-gameplay-title">
+  <div class="section-heading"><h2 id="selected-gameplay-title">{{ "Gameplay Projects" if locale == "en" else "玩法开发作品" }}</h2></div>
+  {% set projectList = projects | selectedProjects(homeSections.gameplay) %}
+  {% set featured = false %}
+  {% include "components/project-grid.njk" %}
+</section>
+<section id="more-projects" class="shell supporting-section" aria-labelledby="more-projects-title">
+  <div class="section-heading"><h2 id="more-projects-title">{{ "More Projects" if locale == "en" else "其他项目" }}</h2></div>
+  <div class="compact-grid">
+    {% for project in projects | selectedProjects(homeSections.more) %}{% include "components/compact-project.njk" %}{% endfor %}
+  </div>
+</section>
+<section id="academic-work" class="shell supporting-section" aria-labelledby="academic-work-title">
+  <div class="section-heading"><h2 id="academic-work-title">{{ "Technical / Academic Work" if locale == "en" else "技术与课程实践" }}</h2></div>
+  <div class="compact-grid">
+    {% for project in projects | selectedProjects(homeSections.academic) %}{% include "components/compact-project.njk" %}{% endfor %}
+    {% for item in background %}<article class="compact-project"><h3>{{ item.title[locale] }}</h3><p>{{ item.summary[locale] }}</p></article>{% endfor %}
+  </div>
+</section>

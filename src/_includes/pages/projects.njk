@@ -1,0 +1,8 @@
+<header class="page-hero shell"><p class="eyebrow">{{ "Projects" if locale == "en" else "项目" }}</p><h1>{{ "Games and technical systems." if locale == "en" else "游戏与技术系统。" }}</h1><p>{{ "From custom engine development to gameplay, technical art, and computer vision." if locale == "en" else "从自定义引擎开发到玩法实现、技术美术与计算机视觉。" }}</p></header>
+{% for group, label in { "core": {"en": "Engine & Gameplay", "zh": "引擎与玩法"}, "art": {"en": "3D & Technical Art", "zh": "3D 与技术美术"}, "supporting": {"en": "Technical / Academic Work", "zh": "技术与课程实践"}, "more": {"en": "More Projects", "zh": "更多项目"} } %}
+<section class="shell section-space">
+  <div class="section-heading"><h2>{{ label[locale] }}</h2></div>
+  {% set projectList = projects | where("group", group) | ranked %}
+  {% include "components/project-grid.njk" %}
+</section>
+{% endfor %}

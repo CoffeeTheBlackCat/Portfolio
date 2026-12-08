@@ -1,0 +1,13 @@
+<header class="page-hero shell"><p class="eyebrow">{{ "About" if locale == "en" else "关于我" }}</p><h1>{{ "Engineering foundations. Creative range." if locale == "en" else "工程基础与创作视野。" }}</h1><p>{{ site.position[locale] }}</p><p>{{ "My background combines computer science and mathematics with game development, technical art, and Digital Studies." if locale == "en" else "我的背景结合计算机科学、数学、游戏开发、技术美术与数字研究。" }}</p></header>
+<section class="shell section-space content-grid">
+  <article class="content-panel"><h2>{{ "Education" if locale == "en" else "教育背景" }}</h2><p>{{ education.school[locale] }}<br>{{ education.degree[locale] }}<br>{{ education.minor[locale] }}<br>{{ education.year }}</p></article>
+  <article class="content-panel"><h2>{{ "Development focus" if locale == "en" else "开发方向" }}</h2><p>{{ "Engine and tools programming, gameplay and game-client development, with technical art as a complementary strength." if locale == "en" else "专注引擎与工具编程、玩法与游戏客户端开发，以技术美术作为补充能力。" }}</p></article>
+  <article class="content-panel"><h2>{{ "Mathematics" if locale == "en" else "数学背景" }}</h2><p>{{ education.mathematics[locale] }}</p></article>
+</section>
+<section class="shell section-space content-grid">
+  <article class="content-panel"><h2>{{ "CS & game coursework" if locale == "en" else "计算机与游戏课程" }}</h2><p>{{ education.coursework[locale] }}</p></article>
+  <article class="content-panel"><h2>{{ "Games & learning" if locale == "en" else "游戏与学习" }}</h2><p>{{ education.interdisciplinary[locale] }}</p></article>
+  <article class="content-panel"><h2>{{ "Algorithms & systems" if locale == "en" else "算法与系统" }}</h2>{% for item in background %}<p>{{ item.summary[locale] }}</p>{% endfor %}</article>
+</section>
+<section class="shell section-space"><div class="section-heading"><h2>{{ "Skills & tools" if locale == "en" else "技能与工具" }}</h2></div><div class="content-grid">{% for skill in skills %}<article class="content-panel"><h3>{{ skill.group[locale] }}</h3><ul class="skill-list">{% for item in skill.items %}<li>{{ item | localized(locale) }}</li>{% endfor %}</ul></article>{% endfor %}</div></section>
+<section class="shell section-space"><h2>{{ "Elsewhere" if locale == "en" else "更多作品" }}</h2>{% set externalLinks = site.externalLinks %}{% include "components/external-links.njk" %}</section>

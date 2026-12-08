@@ -1,0 +1,379 @@
+[
+  {
+    "slug": "cpp-game-engine",
+    "featuredRank": 1,
+    "listingRank": 1,
+    "category": "engine",
+    "group": "core",
+    "title": {
+      "en": "Custom C++ Game Engine",
+      "zh": "自研 C++ 游戏引擎"
+    },
+    "descriptor": {
+      "en": "C++20 / SDL2 — Engine Architecture",
+      "zh": "C++20 / SDL2 — 游戏引擎架构"
+    },
+    "summary": {
+      "en": "A cross-platform C++20 game engine supporting Windows, macOS, and Linux, with data-driven scenes, rendering, collision, audio, and gameplay systems.",
+      "zh": "支持 Windows、macOS 与 Linux 的跨平台 C++20 游戏引擎，涵盖数据驱动场景、渲染、碰撞、音频与玩法系统。"
+    },
+    "platforms": ["Windows", "macOS", "Linux"],
+    "buildEnvironments": ["Visual Studio", "Xcode", "Make"],
+    "developmentNote": {
+      "en": "Developed in C++20 on Windows; tested on Windows, macOS, and Linux.",
+      "zh": "在 Windows 上使用 C++20 开发，并在 Windows、macOS 与 Linux 上完成测试。"
+    },
+    "technologies": [
+      "C++20",
+      "SDL2",
+      "GLM",
+      "RapidJSON",
+      "SDL2_image",
+      "SDL2_mixer",
+      "SDL2_ttf"
+    ],
+    "image": null,
+    "media": { "screenshots": [], "localPreview": null },
+    "externalLinks": [
+      {
+        "type": "video",
+        "label": { "en": "Full Engine Demo", "zh": "完整引擎演示" },
+        "url": "https://youtu.be/2peTNFnBQV4"
+      }
+    ]
+  },
+  {
+    "slug": "night-of-the-forge",
+    "featuredRank": null,
+    "listingRank": 2,
+    "category": "game",
+    "group": "core",
+    "title": {
+      "en": "Night of the Forge",
+      "zh": "Night of the Forge"
+    },
+    "descriptor": {
+      "en": "C++ / Lua — Roguelike Survival",
+      "zh": "C++ / Lua — Roguelike 生存游戏"
+    },
+    "summary": {
+      "en": "A small roguelike survival game built with custom C++ and Lua engine technology and data-driven weapon forging.",
+      "zh": "使用自定义 C++ 与 Lua 引擎技术开发的小型 Roguelike 生存游戏，包含数据驱动的武器锻造系统。"
+    },
+    "technologies": [
+      "C++",
+      "Lua"
+    ],
+    "image": null,
+    "externalLinks": [
+      {
+        "type": "download",
+        "label": {
+          "en": "Game & Windows download on itch.io",
+          "zh": "itch.io 游戏页面与 Windows 下载"
+        },
+        "url": "https://coffeetheblackcat.itch.io/night-of-the-forge"
+      },
+      {
+        "type": "video",
+        "label": {
+          "en": "Watch demo on YouTube",
+          "zh": "在 YouTube 观看演示"
+        },
+        "url": "https://www.youtube.com/watch?v=A_EuL2cJuDo"
+      }
+    ],
+    "builtWithProject": "cpp-game-engine"
+  },
+  {
+    "slug": "carnival-chaos",
+    "collaboration": {
+      "projectType": { "en": "Team Project", "zh": "团队项目" },
+      "engine": "Unity",
+      "language": "C#",
+      "tools": ["Jira", "Git"]
+    },
+    "featuredRank": 2,
+    "listingRank": 3,
+    "category": "game",
+    "group": "core",
+    "title": {
+      "en": "Carnival Chaos",
+      "zh": "Carnival Chaos"
+    },
+    "descriptor": {
+      "en": "Unity / C# — Team Game Project",
+      "zh": "Unity / C# — 团队游戏项目"
+    },
+    "summary": {
+      "en": "A team-developed 2D action-horror game in Unity, featuring a bear fighting enemies.",
+      "zh": "团队使用 Unity 开发的 2D 动作恐怖游戏，以熊与敌人的战斗为主题。"
+    },
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "image": {
+      "src": "/assets/images/projects/carnival-chaos.png",
+      "width": 2218,
+      "height": 1242,
+      "alt": {
+        "en": "Carnival Chaos project screenshot",
+        "zh": "Carnival Chaos 项目截图"
+      }
+    },
+    "externalLinks": [
+      {
+        "type": "play",
+        "label": {
+          "en": "Play on itch.io",
+          "zh": "在 itch.io 游玩"
+        },
+        "url": "https://coffeetheblackcat.itch.io/carnival-chaos"
+      },
+      {
+        "type": "video",
+        "label": {
+          "en": "Watch trailer on YouTube",
+          "zh": "在 YouTube 观看预告片"
+        },
+        "url": "https://www.youtube.com/watch?v=k6DbKQu5ojI",
+        "section": "personal-contributions"
+      }
+    ]
+  },
+  {
+    "slug": "twenty-minute-modeling",
+    "featuredRank": 3,
+    "listingRank": 4,
+    "category": "technical-art",
+    "group": "art",
+    "gallery": "modeling-practice",
+    "title": {
+      "en": "Daily 3D Modeling Practice",
+      "zh": "每日 3D 建模练习"
+    },
+    "descriptor": {
+      "en": "Blender — Modeling Practice",
+      "zh": "Blender — 建模练习"
+    },
+    "summary": {
+      "en": "Recurring Blender practice exploring low-poly modeling, breadth, and iteration. Created as part of 3D Technical Art & Animation at the University of Michigan.",
+      "zh": "通过持续的 Blender 练习探索低多边形建模、题材广度与迭代。作为密歇根大学 3D 技术美术与动画课程的一部分创作。"
+    },
+    "technologies": [
+      "Blender",
+      {
+        "en": "3D Modeling",
+        "zh": "3D 建模"
+      }
+    ],
+    "image": null,
+    "externalLinks": [
+      {
+        "type": "models",
+        "label": {
+          "en": "View Sketchfab profile",
+          "zh": "查看 Sketchfab 个人主页"
+        },
+        "url": "https://sketchfab.com/huangtl1/models"
+      },
+      {
+        "type": "course",
+        "label": {
+          "en": "View University of Michigan Course Model Database",
+          "zh": "查看密歇根大学课程建模作品库"
+        },
+        "url": "https://eecs298.com/galleries/database.html"
+      }
+    ]
+  },
+  {
+    "slug": "zelda-nes-recreation",
+    "featuredRank": null,
+    "listingRank": 5,
+    "category": "game",
+    "group": "core",
+    "title": {
+      "en": "Zelda NES Gameplay Recreation",
+      "zh": "《塞尔达传说》NES 玩法复刻"
+    },
+    "descriptor": {
+      "en": "Unity / C# — Gameplay Systems",
+      "zh": "Unity / C# — 玩法系统"
+    },
+    "summary": {
+      "en": "Unity/C# gameplay recreation featuring combat and room systems, an original large-scale level, and custom gameplay mechanics.",
+      "zh": "基于 Unity/C# 的玩法复刻项目，包含战斗与房间系统、原创大型关卡以及自定义玩法机制。"
+    },
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "image": {
+      "src": "/assets/images/projects/zelda-big-room.png",
+      "caseStudySection": "original-level",
+      "width": 946,
+      "height": 584,
+      "alt": {
+        "en": "Original large-scale maze room designed by Tianlin Huang for the Zelda-style gameplay project",
+        "zh": "黄天麟为塞尔达风格玩法项目设计的原创大型迷宫房间"
+      }
+    },
+    "media": { "screenshots": [], "localPreview": null },
+    "externalLinks": [
+      {
+        "type": "play",
+        "label": {
+          "en": "Play on itch.io",
+          "zh": "在 itch.io 游玩"
+        },
+        "url": "https://coffeetheblackcat.itch.io/the-legend-of-zelda"
+      }
+    ]
+  },
+  {
+    "slug": "dream-wonder",
+    "featuredRank": null,
+    "listingRank": 6,
+    "category": "technical-art",
+    "group": "art",
+    "title": {
+      "en": "Dream Wonder",
+      "zh": "Dream Wonder"
+    },
+    "descriptor": {
+      "en": "3D Technical Art & Unity Integration",
+      "zh": "3D 技术美术与 Unity 集成"
+    },
+    "summary": {
+      "en": "A Unity technical-art project integrating mostly self-created 3D models into a playable environment built on a course-provided code framework.",
+      "zh": "以 3D 资产制作与 Unity 集成为重点的可玩项目；其中大部分 3D 模型由本人制作，可玩部分基于课程提供的代码框架。"
+    },
+    "technologies": ["Blender", "Unity"],
+    "image": null,
+    "externalLinks": [
+      {
+        "type": "download",
+        "label": {
+          "en": "Project on itch.io",
+          "zh": "itch.io 项目页面"
+        },
+        "url": "https://coffeetheblackcat.itch.io/dream-wonder"
+      },
+      {
+        "type": "course",
+        "label": {
+          "en": "University course showcase",
+          "zh": "大学课程作品展示"
+        },
+        "url": "https://eecs298.com/misc/showcase.html"
+      }
+    ]
+  },
+  {
+    "slug": "computer-vision",
+    "featuredRank": null,
+    "listingRank": 7,
+    "category": "academic",
+    "group": "supporting",
+    "title": {
+      "en": "Computer Vision Coursework",
+      "zh": "计算机视觉课程实践"
+    },
+    "descriptor": {
+      "en": "Python / OpenCV / PyTorch — Academic Work",
+      "zh": "Python / OpenCV / PyTorch — 课程实践"
+    },
+    "summary": {
+      "en": "Coursework spanning image processing, geometric alignment, classification, and generative image exercises.",
+      "zh": "涵盖图像处理、几何对齐、分类与生成式图像练习的课程实践。"
+    },
+    "technologies": [
+      "Python",
+      "OpenCV",
+      "PyTorch"
+    ],
+    "image": null,
+    "externalLinks": []
+  },
+  {
+    "slug": "car-race-catcher",
+    "featuredRank": null,
+    "listingRank": 8,
+    "category": "game",
+    "group": "more",
+    "title": {
+      "en": "Car Race Catcher",
+      "zh": "Car Race Catcher"
+    },
+    "descriptor": {
+      "en": "Unity / C# — Racing Prototype",
+      "zh": "Unity / C# — 赛车原型"
+    },
+    "summary": {
+      "en": "A solo Unity/C# racing prototype taken from concept to a playable result.",
+      "zh": "使用 Unity/C# 独立完成的赛车原型，从构想到可玩成果。"
+    },
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "image": {
+      "src": "/assets/images/projects/car-game.png",
+      "width": 1133,
+      "height": 491,
+      "alt": {
+        "en": "Car Race Catcher prototype screenshot",
+        "zh": "Car Race Catcher 赛车原型截图"
+      }
+    },
+    "externalLinks": [
+      {
+        "type": "play",
+        "label": {
+          "en": "Play on itch.io",
+          "zh": "在 itch.io 游玩"
+        },
+        "url": "https://coffeetheblackcat.itch.io/boost-car"
+      }
+    ],
+    "badge": {
+      "en": "Solo Project",
+      "zh": "独立开发"
+    }
+  },
+  {
+    "slug": "rollaroball",
+    "featuredRank": null,
+    "listingRank": 9,
+    "category": "game",
+    "group": "more",
+    "title": {
+      "en": "RollaRoball",
+      "zh": "RollaRoball"
+    },
+    "descriptor": {
+      "en": "Unity — Early Game Project",
+      "zh": "Unity — 早期游戏项目"
+    },
+    "summary": {
+      "en": "An early Unity project released as an HTML5 game.",
+      "zh": "早期 Unity 游戏项目，以 HTML5 形式发布。"
+    },
+    "technologies": [
+      "Unity"
+    ],
+    "image": null,
+    "externalLinks": [
+      {
+        "type": "play",
+        "label": {
+          "en": "Play on itch.io",
+          "zh": "在 itch.io 游玩"
+        },
+        "url": "https://coffeetheblackcat.itch.io/rollaroball"
+      }
+    ]
+  }
+]

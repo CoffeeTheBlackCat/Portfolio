@@ -1,0 +1,10 @@
+[
+  {
+    "title": {"en": "Algorithms & Data Structures", "zh": "算法与数据结构"},
+    "summary": {"en": "C++ coursework in data structures, priority queues, graph algorithms, and dynamic programming.", "zh": "C++ 课程实践涵盖数据结构、优先队列、图算法与动态规划。"}
+  },
+  {
+    "title": {"en": "Computer Organization / Systems", "zh": "计算机组成与系统"},
+    "summary": {"en": "Implemented an assembler, linker, and pipelined processor simulator, including data dependencies, forwarding, and branch handling.", "zh": "实现汇编器、链接器与流水线处理器模拟器，并处理数据依赖、数据转发和分支控制。"}
+  }
+]

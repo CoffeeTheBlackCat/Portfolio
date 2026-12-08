@@ -1,0 +1,5 @@
+{% if externalLinks.length %}
+<ul class="reference-list">
+  {% for link in externalLinks %}<li><a href="{{ link.url }}" rel="external noreferrer">{{ link.label[locale] }} <span aria-hidden="true">↗</span></a></li>{% endfor %}
+</ul>
+{% endif %}
