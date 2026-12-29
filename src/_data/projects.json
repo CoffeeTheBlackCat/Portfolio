@@ -158,8 +158,8 @@
       "zh": "Blender — 建模练习"
     },
     "summary": {
-      "en": "Recurring Blender practice exploring low-poly modeling, breadth, and iteration. Created as part of 3D Technical Art & Animation at the University of Michigan.",
-      "zh": "通过持续的 Blender 练习探索低多边形建模、题材广度与迭代。作为密歇根大学 3D 技术美术与动画课程的一部分创作。"
+      "en": "I created 42 models in Blender for the University of Michigan’s 3D Technical Art & Animation course. I practiced using simple shapes to make low-poly objects, characters and landmarks recognizable.",
+      "zh": "在密歇根大学的 3D 技术美术与动画课程中，我用 Blender 制作了 42 个模型，练习用简洁的低多边形轮廓表现日常物品、角色和地标建筑。"
     },
     "technologies": [
       "Blender",
@@ -199,12 +199,12 @@
       "zh": "《塞尔达传说》NES 玩法复刻"
     },
     "descriptor": {
-      "en": "Unity / C# — Gameplay Systems",
-      "zh": "Unity / C# — 玩法系统"
+      "en": "Unity / C# — Level Design & Weapons",
+      "zh": "Unity / C# — 关卡设计与武器开发"
     },
     "summary": {
-      "en": "Unity/C# gameplay recreation featuring combat and room systems, an original large-scale level, and custom gameplay mechanics.",
-      "zh": "基于 Unity/C# 的玩法复刻项目，包含战斗与房间系统、原创大型关卡以及自定义玩法机制。"
+      "en": "I programmed weapons and designed an original large-scale level around a rail mechanic my teammate built. Players move a cannon to clear a path through the maze.",
+      "zh": "在双人项目中，我负责武器系统开发，并利用队友实现的轨道机关设计了大型迷宫房间。玩家需要移动炮塔，击碎挡路的岩石。"
     },
     "technologies": [
       "Unity",

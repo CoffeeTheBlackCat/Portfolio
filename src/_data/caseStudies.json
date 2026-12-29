@@ -113,8 +113,12 @@
       },
       "paragraphs": [
         {
-          "en": "This small roguelike survival game combines custom C++/Lua engine technology with data-driven weapon forging. It was released as a Windows download.",
-          "zh": "这款小型 Roguelike 生存游戏结合自定义 C++/Lua 引擎技术与数据驱动的武器锻造，并以 Windows 下载版形式发布。"
+          "en": "I built this survival game on my C++ and Lua engine and released a Windows build on itch.io. Weapons automatically target enemies and fire projectiles, leaving the player free to move and plan upgrades.",
+          "zh": "我在自己的 C++ 和 Lua 引擎上独立开发了这款生存游戏，并在 itch.io 发布了 Windows 版。武器会自动索敌并发射投射物，玩家可以专注于走位和升级选择。"
+        },
+        {
+          "en": "When a player’s weapons match a recipe, the player can confirm the fusion. The new weapon inherits stats from its ingredients. The game removes the consumed weapons and their remaining projectiles so old attacks don’t persist after the upgrade.",
+          "zh": "玩家持有的武器满足配方后，可以确认融合。新武器继承原武器的属性，系统同时移除被消耗的武器及其残留投射物，避免升级后旧攻击仍在场上生效。"
         }
       ],
       "evidence": "Reviewed portfolio description"
@@ -192,13 +196,13 @@
       "id": "overview",
       "status": "published",
       "title": {
-        "en": "Overview",
-        "zh": "项目概览"
+        "en": "Team roles",
+        "zh": "双人分工"
       },
       "paragraphs": [
         {
-          "en": "This Unity/C# project combines recreated NES Zelda-style gameplay, my original level design, and custom mechanics built for that level. It goes beyond a one-to-one recreation: the large maze room and its rail push-block extension are my additions.",
-          "zh": "这个 Unity/C# 项目结合了 NES《塞尔达传说》风格的玩法复刻、我的原创关卡设计，以及为该关卡开发的自定义机制。它并非一比一复刻：大型迷宫房间与轨道推块扩展是我加入的内容。"
+          "en": "We recreated NES-style combat and exploration in Unity. I programmed the weapons and independently designed the large maze room shown below. My teammate proposed and implemented the rail system we used for the puzzle.",
+          "zh": "我们用 Unity 复刻了 NES 版的战斗与探索玩法。我主要负责武器系统开发，并独立设计了下图中的大型迷宫房间。轨道推块机制由队友提出并实现。"
         }
       ],
       "evidence": "Reviewed portfolio description"
@@ -207,13 +211,13 @@
       "id": "gameplay",
       "status": "published",
       "title": {
-        "en": "Core Gameplay Recreation",
-        "zh": "核心玩法复刻"
+        "en": "Weapon programming",
+        "zh": "武器系统"
       },
       "paragraphs": [
         {
-          "en": "My core recreation work covered player movement, sword combat, bow/beam, boomerang and bombs, room logic, camera/room transitions, stairs/teleport behavior, collisions and triggers. These recreate Zelda-style gameplay rather than claim new inventions.",
-          "zh": "基础复刻工作包括角色移动、剑术战斗、弓／剑气、回旋镖与炸弹、房间逻辑、相机／房间切换、楼梯／传送行为，以及碰撞与触发器。这些内容属于塞尔达风格的玩法复刻，而非原创机制。"
+          "en": "My work included sword attacks, arrows, sword beams, the boomerang and bombs. I also helped integrate these weapons into the rooms and debug interactions during play.",
+          "zh": "我负责的武器包括剑、弓箭、剑气、回旋镖和炸弹，也参与了房间内的功能整合与协作调试。"
         }
       ],
       "evidence": "Reviewed portfolio description"
@@ -222,13 +226,13 @@
       "id": "original-level",
       "status": "published",
       "title": {
-        "en": "Original Level Design",
-        "zh": "原创关卡设计"
+        "en": "Teaching the cannon puzzle",
+        "zh": "用场景教玩家操作炮塔"
       },
       "paragraphs": [
         {
-          "en": "After recreating the core Zelda-style gameplay systems, I designed an original large-scale maze room that required additional gameplay logic beyond the base recreation. It is intentionally much larger than the recreated rooms, with a maze/trap-style layout of my own design—not a room from Nintendo's original game.",
-          "zh": "在完成基础的《塞尔达传说》风格玩法系统后，我设计了一个原创的大型迷宫房间，并针对该关卡加入了额外的玩法逻辑。它刻意比复刻房间大得多，采用我自己设计的迷宫／陷阱式布局，并非任天堂原作中的房间。"
+          "en": "In the lower left, water limits where the player can stand. Yellow rocks block the route forward. To open the path, the player has to push the cannon along its rail until a shot lines up with the rocks. The newly opened passage confirms that the shot worked.",
+          "zh": "房间左下角的水域限制了玩家的落脚点，黄色岩石挡住去路。玩家需要沿轨道推动炮塔，让炮弹对准岩石。岩石被击碎后，原本走不通的路就打开了。"
         }
       ],
       "evidence": "Reviewed portfolio description"
@@ -237,13 +241,17 @@
       "id": "custom-mechanics",
       "status": "published",
       "title": {
-        "en": "Custom Rail Push-Block Mechanic",
-        "zh": "自定义轨道推块机制"
+        "en": "From puzzle to combat",
+        "zh": "从解谜到战斗"
       },
       "paragraphs": [
         {
-          "en": "To support the original maze room, I implemented a custom push-block system constrained by rail paths. The system checks whether a valid rail exists before allowing movement, supports four-direction tile-based pushing, and interacts with room state.",
-          "zh": "为支持原创迷宫关卡，我实现了基于轨道路径的自定义推块系统。系统会在移动前检测目标方向是否存在有效轨道，支持四方向按格移动，并能够与房间状态联动。"
+          "en": "The rail system supports four-direction tile-based pushing. I placed the tracks and obstacles so players could learn to line up a shot against a stationary target before using the cannon again in the boss encounter.",
+          "zh": "轨道允许玩家沿四个方向逐格推动炮塔。我通过轨道和障碍物的布置，让玩家先用固定的岩石练习瞄准，再在首领战中运用同一机制。"
+        },
+        {
+          "en": "Some playtesters found the room difficult. In another playtest, I’d record when players first push the cannon and when they first hit the rocks. That would help me distinguish trouble discovering the interaction from trouble lining up a shot.",
+          "zh": "部分试玩玩家觉得房间偏难。下次测试时，我会分别记录玩家首次推动炮塔和首次击中岩石的时间，区分玩家是没发现炮塔可以移动，还是已经理解了规则却难以对准目标。"
         }
       ],
       "evidence": "Reviewed portfolio description"

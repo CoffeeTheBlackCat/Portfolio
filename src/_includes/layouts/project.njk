@@ -43,6 +43,14 @@ layout: layouts/base.njk
         {% set externalLinks = project.externalLinks | where("section", section.id) %}{% include "components/external-links.njk" %}
         {% if project.image and project.image.caseStudySection == section.id %}
         <figure class="project-image"><img src="{{ project.image.src }}" alt="{{ project.image.alt[locale] }}" width="{{ project.image.width }}" height="{{ project.image.height }}" loading="lazy"><figcaption>{{ project.image.alt[locale] }}</figcaption></figure>
+        {% if project.slug == "zelda-nes-recreation" %}
+          <figure class="project-image">
+            <div class="maze-detail">
+              <img src="{{ project.image.src }}" alt="{{ 'Water channels, narrow crossings and rocks in the southwest corner' if locale == 'en' else '迷宫左下角的水道、狭窄通路与岩石' }}" width="946" height="584" loading="lazy">
+            </div>
+            <figcaption>{{ "Lower-left detail · The water separates the player from the rocks. The narrow crossings limit where the player can stand to push." if locale == "en" else "左下角局部 · 水道隔开了玩家与岩石，狭窄的通路限制了玩家能站在哪一侧推动炮塔。" }}</figcaption>
+          </figure>
+        {% endif %}
         {% endif %}
       </section>
       {% endfor %}

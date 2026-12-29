@@ -190,3 +190,7 @@ figcaption { margin-top: .75rem; color: var(--muted); font-size: .9rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Show the bottom-left 360 x 180 region of the 946 x 584 room. */
+.maze-detail { overflow: hidden; aspect-ratio: 2; }
+.project-image .maze-detail img { display: block; width: 262.778%; max-width: none; max-height: none; height: auto; transform: translateY(-69.18%); border: 0; }

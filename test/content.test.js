@@ -92,6 +92,8 @@ test("Zelda separates recreation, original level design and custom mechanics", (
   assert.deepEqual(zelda.media, {screenshots: [], localPreview: null});
   const sections = publishedSections(cases[zelda.slug]);
   assert.deepEqual(sections.map(section => section.id), ["overview", "gameplay", "original-level", "custom-mechanics"]);
+  assert.match(sections[0].paragraphs[0].en, /teammate proposed and implemented/);
+  assert.match(sections[0].paragraphs[0].zh, /队友提出并实现/);
   assert.match(sections[3].paragraphs[0].en, /four-direction tile-based pushing/);
   assert.doesNotMatch(JSON.stringify(sections), /0\.33|railLayerMask|Oldmanroomdoor|resetBlock|reopen|Jira|GitLab|team workflow/);
 });
@@ -201,6 +203,8 @@ test("invalid foundations, duplicated identities, and relationship cycles fail t
 test("model series uses approved daily naming without a timing-based publication gate", () => {
   const series = projectBySlug(projects, "twenty-minute-modeling");
   assert.deepEqual(series.title, {en: "Daily 3D Modeling Practice", zh: "每日 3D 建模练习"});
+  assert.match(series.summary.en, /42 models in Blender/);
+  assert.match(series.summary.zh, /42 个模型/);
   assert.equal(series.gallery, "modeling-practice");
   assert.ok(models.every(m => m.collection === "modeling-practice"));
   assert.equal(galleryItems([{...readyModel(), assignmentStatus: "confirmed-timed"}]).length, 0);
